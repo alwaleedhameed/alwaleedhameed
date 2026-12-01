@@ -14,13 +14,12 @@ def __init__(self):
     self.major = "Computer Science & Engineering"
     self.minor = 'Mathematics'
     self.university = 'AUB Mediterraneo'
-    self.advanced_coding_langs = ["Python", "Java"]
-    self.beginner_coding_langs = ["C", "HTML", "CSS", "Verilog"]
+    self.languages = ["Python", "Java", "C++", "C", "HTML", "CSS"]
     self.residence = "Pafos, Cyprus"
     self.job = "Part-time Sales Assistant"
     self.trying_to_escape_job = True
     self.seeking_opportunities = True
-    self.hobbies = ["Basketball", "Cooking", "Weightlifting", "Adventuring"]
+    self.hobbies = ["Guitar", "Basketball", "Cooking", "Weightlifting", "Adventuring"]
     self.verbal_languages = ["English", "Arabic"]
 ```
 ![](https://komarev.com/ghpvc/?username=alwaleed&color=dc143c)
